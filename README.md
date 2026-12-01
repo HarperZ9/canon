@@ -1,7 +1,14 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HarperZ9/canon/main/docs/art/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/HarperZ9/canon/main/docs/art/hero-light.svg" alt="canon: One local record of your agent instructions and project state, written into each coding agent's own file. Layered rings drawn in fine lines, each slightly deformed, tighten around a bright core." width="100%">
-</picture>
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-canon.svg" alt="canon: Single local record of agent instructions synced across coding agents." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/flywheel">The Flywheel</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
 
 # canon
 
